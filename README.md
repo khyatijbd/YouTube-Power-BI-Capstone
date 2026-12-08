@@ -1,6 +1,6 @@
 # Global YouTube Statistics | Power BI Capstone
 
-Two report pages analyze a 2023 snapshot of 995 YouTube channels. Open `YouTubeAnalytics.pbip` in Power BI Desktop after extracting the full folder. The cleaned data is embedded in the semantic model for portability. Use Refresh if the model opens without data. The supplied CSV is the readable copy of the imported data.
+Two report pages analyze a 2023 snapshot of 995 YouTube channels. Open `YouTubeAnalytics.pbip` in Power BI Desktop after extracting the full folder. The cleaned data is embedded in the semantic model for portability. Select **Refresh now** when the project first opens, then save once the data appears. The supplied CSV is the readable copy of the imported data.
 
 ## Results
 
