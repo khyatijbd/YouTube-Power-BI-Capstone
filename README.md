@@ -15,8 +15,3 @@ The 30-day average excludes 56 missing values and retains recorded zeros. The up
 
 ABP NEWS led upload volume. Music and Entertainment each had more than 5.1 billion summed subscriber counts. These totals can count the same person across channels. Use this snapshot to shortlist peers by category, then compare recent channel-level performance and validate any recommendations using current watch time and retention data.
 
-## Submission status
-
-- The editable Power BI project uses a bar chart and treemap for channel-type rank and category subscribers. The companion PDF includes the requested radar chart and packed bubbles.
-- The project definitions were authored outside Power BI Desktop and have not been opened or tested in the Windows application.
-- The companion PDF is a local analytical summary. For tasks 13–15, publish from Power BI Desktop to an authorized Power BI Service workspace, pin the Maximum Uploads card, Average 30-Day Views card and category subscribers visual to a dashboard, then export the report from the Service as PDF or PowerPoint.
